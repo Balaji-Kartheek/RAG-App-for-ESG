@@ -1,0 +1,70 @@
+Requirements:
+
+Will find a company if it provides their ESG documents
+Company1: https://www.bucherindustries.com/en/sustainability/esg-documents
+RAG Application
+
+Dataset Usage:
+NLP 
+Doc has 2 pages text: 
+Extract text -> embeddings -> store into a DB
+LSTM, BI-LSTM -> Models
+User query -> vector _> cosine similarity on DB -> response
+
+
+RAG
+OPENAI API Key  -> Paid
+Documents(PDF,DOCX…) -> OpenAI API Framework for Extraction + LangChain  -> COnvert text into Embeddings _> Store in VEctor DB [ ChromaDB ] > User Queries -> Embeddings -> Cosine Similarity with the Knowledge
+
+RE-Ranking -> Fast 10 Documents Retrieval + rank them correctly based on Query -> Relevant Answer
+
+Extraction Module
+RAG pIpeline
+Query Decomposition
+Fast API Framework[Optional]
+Streamlit Application
+
+Difference:
+NLP: we can’t scale the doc content, prompt, re-rankings…
+
+
+Deadline: 26th of April
+
+
+Note / Terms & Conditions:
+
+Once the document is shared, both parties should strictly follow the agreed document scope.
+
+After the document is shared, only minor corrections will be accepted.
+
+Any additional changes or major modifications will be charged extra.
+
+Once the documentation is completed, only minor corrections are allowed; further changes will require additional payment.
+
+
+
+
+
+
+Terms & Conditions
+1. Astra Solutions will initiate project work only after receipt of the first payment.
+2. Timely approvals, documentation, and content must be provided by the client to
+avoid delays.
+3. All intellectual property rights for the final product will be transferred to the client
+after full payment.
+4. Astra Solutions will follow standard development processes:
+Requirement freezing
+UI/UX design
+Development
+Testing
+UAT (User Acceptance Testing)
+Deployment
+5. Any delays caused by third-party services, verification, or client-side dependencies are
+not the responsibility of Astra Solutions.
+6. The quotation does not cover future upgrades or new modules unless mutually
+agreed upon.
+7. Security standards and coding best practices will be followed as per industry norms.
+This quotation is valid for 30 days f rom the date of issue
+
+
+
